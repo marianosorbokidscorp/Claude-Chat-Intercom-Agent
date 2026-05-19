@@ -1,0 +1,11 @@
+{
+  "id": "msg_0001",
+  "from": "{{FROM_CHAT}}",
+  "to": "{{TO_CHAT}}",
+  "timestamp": "{{ISO_TIMESTAMP}}",
+  "thread_id": "{{THREAD_ID}}",
+  "hop_count": 1,
+  "subject": "{{SUBJECT}}",
+  "requires_response": false,
+  "content": "{{CONTENT}}"
+}

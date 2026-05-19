@@ -1,0 +1,8 @@
+{
+  "agent": "{{CHAT_NAME}}",
+  "status": "initializing",
+  "current_task": null,
+  "last_seen": null,
+  "inbox_pending": 0,
+  "working_on_note": null
+}

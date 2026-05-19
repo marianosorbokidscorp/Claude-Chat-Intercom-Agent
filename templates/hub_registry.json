@@ -1,0 +1,14 @@
+{
+  "project": "{{PROJECT_NAME}}",
+  "last_scanned": "{{ISO_DATE}}",
+  "hubs": {
+    "{{HUB_NAME}}": {
+      "path": "shared/hubs/{{HUB_NAME}}.md",
+      "assembler": "{{ASSEMBLER_CHAT}}",
+      "can_contribute": [],
+      "conexiones_in": 0,
+      "marcada_manual": false,
+      "importance": "high"
+    }
+  }
+}

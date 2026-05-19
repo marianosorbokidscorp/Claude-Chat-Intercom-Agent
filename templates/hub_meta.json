@@ -1,0 +1,15 @@
+{
+  "hub": "{{HUB_NAME}}",
+  "assembler": "{{ASSEMBLER_CHAT}}",
+  "can_contribute": [],
+  "assemble_trigger": "any_contribution",
+  "assemble_interval_min": 30,
+  "sections": {},
+  "conflict_resolution": "assembler_decides",
+  "require_human_approval": false,
+  "discovery": {
+    "conexiones_in": 0,
+    "marcada_manual": false,
+    "detectada_en": "{{ISO_DATE}}"
+  }
+}
